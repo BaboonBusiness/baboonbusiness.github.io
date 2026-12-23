@@ -1,0 +1,14 @@
+{
+    "version":  "0.1.77",
+    "code":  78,
+    "date":  "2026-12-23T07:32:40Z",
+    "bytes":  399162321,
+    "sha256":  "9ec6779d127c2038abd5c0a78d1f18e11502908c93b189c52f993b83d9d29a26",
+    "notes":  [
+                  "New lobby, boxing arena, playground, sandbox and Baboon Mart",
+                  "All five hunt maps are new",
+                  "Nobody can glitch out of the maps any more",
+                  "Your player ID stays the same after an update",
+                  "New start intro, shop and wardrobe"
+              ]
+}
