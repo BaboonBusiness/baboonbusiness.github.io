@@ -1,16 +1,15 @@
 {
-    "version":  "0.1.80",
-    "code":  81,
-    "date":  "2026-12-27T04:40:26Z",
-    "bytes":  393308829,
-    "sha256":  "2833bc1065e68271aeb684762ecae5cdb347c80614c2c270e395fd7d81f0ce68",
+    "version":  "0.1.81",
+    "code":  82,
+    "date":  "2026-12-27T20:37:07Z",
+    "bytes":  396356697,
+    "sha256":  "cd7959f0af252e54e0dd8ef8efd96377f8e4fa71919e557c24cf410772025cb4",
     "notes":  [
+                  "New: BLACKOUT, a horror mode in a dark factory. Three things to do before something finds you",
+                  "Pick up bodies, pieces and ripped off arms, and carry or throw them",
+                  "Staff menus go up by rank: each one has everything the ranks below it have",
                   "Baboon Business starts with a drive: steer the van with your hands and find fuel on the way",
-                  "More gore: organs and guts are back (GORE OFF in the settings hides them)",
-                  "Every map checked: holes closed, no more places to get stuck",
-                  "Smaller download",
-                  "New night bus intro, General Store, computers and wardrobes",
-                  "Glowing rank tags",
-                  "Coming soon: BLACKOUT, a horror mode in a dark factory"
+                  "Organs and guts are back (GORE OFF in the settings hides them)",
+                  "Every map checked: holes closed, no more places to get stuck"
               ]
 }
