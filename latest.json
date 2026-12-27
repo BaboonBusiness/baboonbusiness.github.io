@@ -1,15 +1,16 @@
 {
-    "version":  "0.1.79",
-    "code":  80,
-    "date":  "2026-12-27T02:27:45Z",
-    "bytes":  459592997,
-    "sha256":  "58a05c55e3a397e0fa1805067d9f9466da44b10e7c97df56c07c0fff59ad57fd",
+    "version":  "0.1.80",
+    "code":  81,
+    "date":  "2026-12-27T04:40:26Z",
+    "bytes":  393308829,
+    "sha256":  "2833bc1065e68271aeb684762ecae5cdb347c80614c2c270e395fd7d81f0ce68",
     "notes":  [
-                  "New lobby, boxing arena, sandbox and Baboon Mart",
-                  "All five hunt maps are new",
-                  "Nobody can glitch out of the maps any more",
-                  "Your player ID stays the same after an update",
-                  "New start intro, shop and wardrobe",
+                  "Baboon Business starts with a drive: steer the van with your hands and find fuel on the way",
+                  "More gore: organs and guts are back (GORE OFF in the settings hides them)",
+                  "Every map checked: holes closed, no more places to get stuck",
+                  "Smaller download",
+                  "New night bus intro, General Store, computers and wardrobes",
+                  "Glowing rank tags",
                   "Coming soon: BLACKOUT, a horror mode in a dark factory"
               ]
 }
