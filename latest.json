@@ -1,15 +1,27 @@
 {
-    "version":  "0.1.81",
-    "code":  82,
-    "date":  "2026-12-27T20:37:07Z",
-    "bytes":  396356697,
-    "sha256":  "cd7959f0af252e54e0dd8ef8efd96377f8e4fa71919e557c24cf410772025cb4",
+    "version":  "0.1.84",
+    "code":  85,
+    "date":  "2026-12-28T18:57:39Z",
+    "bytes":  418084829,
+    "sha256":  "e808796fcb03719f1a9a2ce6ec5687699aa8fa19b5097a5f780a10ad5f0445df",
     "notes":  [
-                  "New: BLACKOUT, a horror mode in a dark factory. Three things to do before something finds you",
+                  "HERO BRAWL is back, through the sixth gate in the lodge: pick a hero and fight everyone in a ruined city",
+                  "KING ECLIPSE can be played now: a stone fist, black suns, he leaps, lifts cars and throws them",
+                  "TEMPEST can throw his hammer and it flies back. AFTERBURN punches with rockets",
+                  "Fill your bar by fighting, then press B for the big one",
+                  "Throw cars and rubble, pick up supplies, and when fewer than four play, bots join in",
+                  "New in the shop: ROLES, paid with baboons. You carry one role at a time",
+                  "HEALER: a medkit on your back. Sew a ripped off arm back on, a friend\u0027s or your own",
+                  "TRAPPER: a bear trap on your back. Set it on the floor and it holds the monster",
+                  "A third role is coming soon",
+                  "BLACKOUT, the horror mode, is open: a dark factory, three things to do before something finds you",
                   "Pick up bodies, pieces and ripped off arms, and carry or throw them",
-                  "Staff menus go up by rank: each one has everything the ranks below it have",
-                  "Baboon Business starts with a drive: steer the van with your hands and find fuel on the way",
-                  "Organs and guts are back (GORE OFF in the settings hides them)",
-                  "Every map checked: holes closed, no more places to get stuck"
+                  "What you wear on your wrist bends with your arm instead of going through it",
+                  "A ripped off arm or any other piece keeps the color you picked, it no longer turns green",
+                  "An arm you sew back on is back on for everybody in the room, and everyone sees the same bodies and pieces in the same places",
+                  "Grab somebody and your hand takes them by the chest first",
+                  "Maps no longer vanish around you, and far away things stay where they are",
+                  "BABOON BUSINESS: a day lasts 2 minutes, a night 1 minute",
+                  "BLACKOUT: what hunts you is a bit faster than you, not twice as fast"
               ]
 }
